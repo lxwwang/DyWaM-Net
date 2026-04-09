@@ -13,7 +13,11 @@
 ## 📖 Introduction
 
 This repository holds the official implementation of **DyWaM-Net**, a novel end-to-end collaborative diagnosis framework for the early and accurate diagnosis of Alzheimer's disease (AD). 
-
+<p align="center">
+  <img src="figures/framework.png" width="800" alt="DyWaM-Net Framework">
+  <br>
+  <em>Figure 1: The overall framework of DyWaM-Net, featuring 3D Wavelet Residual Blocks and Swin-Mamba architecture.</em>
+</p>
 Existing multimodal diagnosis methods face multiple challenges, including insufficient feature extraction for small lesions, difficulties in spatio-temporal modeling, noise interference in high-dimensional functional data, and blocked decision boundaries due to the unbalanced distribution of real clinical data.To overcome these challenges, DyWaM-Net deeply integrates the static spatial anatomical information of structural magnetic resonance imaging (sMRI) and the dynamic temporal network features of functional magnetic resonance imaging (fMRI).
 
 **Key Contributions:**
