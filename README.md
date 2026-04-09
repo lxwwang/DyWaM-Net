@@ -14,7 +14,7 @@
 
 This repository holds the official implementation of **DyWaM-Net**, a novel end-to-end collaborative diagnosis framework for the early and accurate diagnosis of Alzheimer's disease (AD). 
 <p align="center">
-  <img src="figures/framework.png" width="800" alt="DyWaM-Net Framework">
+  <img src="framework.png" width="800" alt="DyWaM-Net Framework">
   <br>
   <em>Figure 1: The overall framework of DyWaM-Net, featuring 3D Wavelet Residual Blocks and Swin-Mamba architecture.</em>
 </p>
