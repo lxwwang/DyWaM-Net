@@ -12,16 +12,16 @@
 
 ## 📖 Introduction
 
-[cite_start]This repository holds the official implementation of **DyWaM-Net**, a novel end-to-end collaborative diagnosis framework for the early and accurate diagnosis of Alzheimer's disease (AD). 
+This repository holds the official implementation of **DyWaM-Net**, a novel end-to-end collaborative diagnosis framework for the early and accurate diagnosis of Alzheimer's disease (AD). 
 
-[cite_start]Existing multimodal diagnosis methods face multiple challenges, including insufficient feature extraction for small lesions, difficulties in spatio-temporal modeling, noise interference in high-dimensional functional data, and blocked decision boundaries due to the unbalanced distribution of real clinical data.To overcome these challenges, DyWaM-Net deeply integrates the static spatial anatomical information of structural magnetic resonance imaging (sMRI) and the dynamic temporal network features of functional magnetic resonance imaging (fMRI).
+Existing multimodal diagnosis methods face multiple challenges, including insufficient feature extraction for small lesions, difficulties in spatio-temporal modeling, noise interference in high-dimensional functional data, and blocked decision boundaries due to the unbalanced distribution of real clinical data.To overcome these challenges, DyWaM-Net deeply integrates the static spatial anatomical information of structural magnetic resonance imaging (sMRI) and the dynamic temporal network features of functional magnetic resonance imaging (fMRI).
 
 **Key Contributions:**
-* [cite_start]**sMRI Encoder via Wavelet Residual Network:** Proposes a 3D wavelet residual block (WaveResBlock3D) to physically deconstruct brain images into low-frequency global skeletons and high-frequency lesion textures in the frequency domain.
-* [cite_start]**fMRI Decoupled Sequence Encoding:** Introduces Temporal-Channel Joint Attention (TCJA) as a dynamic denoising gating mechanism, combined with a Swin-Mamba architecture to efficiently capture dynamic functional abnormalities with linear computational complexity.
-* [cite_start]**Cross-Modal Interaction:** Constructs a cross-modal interaction mechanism based on cross-attention to achieve deep fusion of heterogeneous imaging features.
-* [cite_start]**Imbalanced Data Optimization:** Designs a Reinforcement-Guided Adaptive Focal Loss (RGAFL) mechanism, utilizing a dual-head Deep Q-Network (DQN) to dynamically fine-tune loss hyperparameters based on real-time classification performance feedback.
-* [cite_start]**Superior Performance:** Evaluated on the ADNI benchmark dataset, the framework achieves state-of-the-art accuracies of 97.67%, 95.15%, and 95.00% in AD/NC, MCI/NC, and AD/MCI classification tasks, respectively.
+* **sMRI Encoder via Wavelet Residual Network:** Proposes a 3D wavelet residual block (WaveResBlock3D) to physically deconstruct brain images into low-frequency global skeletons and high-frequency lesion textures in the frequency domain.
+* **fMRI Decoupled Sequence Encoding:** Introduces Temporal-Channel Joint Attention (TCJA) as a dynamic denoising gating mechanism, combined with a Swin-Mamba architecture to efficiently capture dynamic functional abnormalities with linear computational complexity.
+* **Cross-Modal Interaction:** Constructs a cross-modal interaction mechanism based on cross-attention to achieve deep fusion of heterogeneous imaging features.
+* **Imbalanced Data Optimization:** Designs a Reinforcement-Guided Adaptive Focal Loss (RGAFL) mechanism, utilizing a dual-head Deep Q-Network (DQN) to dynamically fine-tune loss hyperparameters based on real-time classification performance feedback.
+* **Superior Performance:** Evaluated on the ADNI benchmark dataset, the framework achieves state-of-the-art accuracies of 97.67%, 95.15%, and 95.00% in AD/NC, MCI/NC, and AD/MCI classification tasks, respectively.
 
 ---
 
@@ -41,16 +41,16 @@ Researchers interested in accessing the code for review or academic purposes can
 
 ## 🛠️ Requirements
 
-[cite_start]The model is built and evaluated in the following environment[cite: 388]:
+The model is built and evaluated in the following environment[cite: 388]:
 
 * Python >= 3.10
-* [cite_start]PyTorch == 2.0.0 
-* [cite_start]CUDA == 11.8
+* PyTorch == 2.0.0 
+* CUDA == 11.8
 * PyTorch Lightning
 * NumPy
 * Pandas
 * Matplotlib
-* [cite_start]DPABI (For dual-modal data preprocessing)
+* DPABI (For dual-modal data preprocessing)
 
 To install dependencies:
 ```bash
